@@ -146,10 +146,9 @@ LLM: локальная Ollama (qwen2.5:7b) или OpenAI-совместимый
 На CPU qwen2.5:7b может ошибаться в многошаговых диалогах; для стабильной работы рекомендуется GLM-5.2 через Tatnet.
 
 ## Скриншоты
+<img width="826" height="601" alt="scenario_3_5" src="https://github.com/user-attachments/assets/32c07a10-fbb4-4bb7-9386-8931a86ffcdb" />
+<img width="831" height="574" alt="scenario_1_2" src="https://github.com/user-attachments/assets/55d8f433-9124-4100-ab88-6c6378966e79" />
 
-![Сценарии 1-2](https://raw.githubusercontent.com/AICodexProjects/mcp-excel-agent/main/scenario_1_2.png)
-
-![Сценарии 3-5](https://raw.githubusercontent.com/AICodexProjects/mcp-excel-agent/main/scenario_3_5.png)
 
 
 
