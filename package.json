@@ -1,0 +1,18 @@
+{
+  "name": "10",
+  "version": "1.0.0",
+  "description": "AI-агент для работы с Excel через MCP",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "exceljs": "^4.4.0",
+    "openai": "^7.73.0"
+  }
+}
