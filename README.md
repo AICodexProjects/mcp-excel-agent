@@ -147,9 +147,9 @@ LLM: локальная Ollama (qwen2.5:7b) или OpenAI-совместимый
 
 ## Скриншоты
 
-<img src="https://raw.githubusercontent.com/AICodexProjects/mcp-excel-agent/main/scenario_1_2.png" width="900">
-<br><br>
-<img src="https://raw.githubusercontent.com/AICodexProjects/mcp-excel-agent/main/scenario_3_5.png" width="900">
+![Сценарии 1-2](https://raw.githubusercontent.com/AICodexProjects/mcp-excel-agent/main/scenario_1_2.png)
+
+![Сценарии 3-5](https://raw.githubusercontent.com/AICodexProjects/mcp-excel-agent/main/scenario_3_5.png)
 
 
 
