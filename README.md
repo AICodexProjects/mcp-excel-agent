@@ -147,7 +147,10 @@ LLM: локальная Ollama (qwen2.5:7b) или OpenAI-совместимый
 
 ## Скриншоты
 
-![Сценарии 1-2: добавление заявки и изменение статуса](scenario_1_2.png)
-![Сценарии 3-5: фильтрация и обработка ошибок](scenario_3_5.png)
+<img src="https://raw.githubusercontent.com/AICodexProjects/mcp-excel-agent/main/scenario_1_2.png" width="900">
+<br><br>
+<img src="https://raw.githubusercontent.com/AICodexProjects/mcp-excel-agent/main/scenario_3_5.png" width="900">
+
+
 
 
